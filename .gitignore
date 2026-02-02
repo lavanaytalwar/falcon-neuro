@@ -1,0 +1,22 @@
+# Ignore Data
+data_train_test/
+*.zip
+*.tar.gz
+
+# # Ignore Results (too many images)
+# orig_test_inference_results/
+# demo_inference_results/
+
+# Ignore Python Cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore Virtual Env
+venv/
+env/
+.env
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
