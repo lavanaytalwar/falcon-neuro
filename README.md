@@ -8,6 +8,12 @@
 
 > **Achieving 53.07% mIoU on unstructured desert terrain using Vision Transformers and Attention Gates.**
 
+**Author:** Lavanay Talwar · [GitHub](https://github.com/lavanaytalwar) · [Portfolio](https://lavanaytalwar.github.io/portfolio) · [LinkedIn](https://linkedin.com/in/lavanay-talwar)
+
+🏆 First Runner-Up, PayLoad by Devfolio 2026 (Computer Vision track), built as a four-person team.
+
+Original team repository: [thetruth65/payload-offroad-segmentation-dino-attn-unet](https://github.com/thetruth65/payload-offroad-segmentation-dino-attn-unet)
+
 ---
 
 ## 🏜️ Problem Statement
@@ -60,8 +66,8 @@ Unlike black-box models, we visualize the internal decision process using our cu
 ### 1. Installation
 Clone the repository and install dependencies:
 ```bash
-git clone https://github.com/thetruth65/payload-offroad-segmentation-dino-attn-unet.git
-cd payload-offroad-segmentation-dino-attn-unet
+git clone https://github.com/lavanaytalwar/Falcon-Neuro.git
+cd Falcon-Neuro
 pip install -r requirements.txt
 ```
 
@@ -125,7 +131,7 @@ While the model excels at structural understanding (Sky/Ground), it faces challe
 
 ## 👥 Contributors
 
-- **LAVANAY TALWAR**
+- **LAVANAY TALWAR** (@lavanaytalwar)
 - **AKASH VERMA**
 - **LAKSH AGRAWAL**
 - **MOHIT SHARMA**
